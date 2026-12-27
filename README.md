@@ -5,7 +5,7 @@
 
 - **Note:** All company names, systems, users, and incident evidence were simulated for educational purposes and do not represent a real organization or security breach.
 
-- **Table of contents**
+- **Files**
   - **Final Exam Project**
   - **Incident Response Report**
 
